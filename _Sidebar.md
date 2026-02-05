@@ -4,4 +4,4 @@
 
 ## Player Tendencies
 
-[[Change Player Tendencies]]
+[[Change Player Tendencies]](Player-Tendencies)

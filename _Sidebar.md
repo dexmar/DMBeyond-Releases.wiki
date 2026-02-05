@@ -1,7 +1,7 @@
 # Table of Contents
 
-## Manager Tendencies
+## Play-by-Play data
 
-## Player Tendencies
+## Managerial Profiles
 
 [Change Player Tendencies](Player-Tendencies)

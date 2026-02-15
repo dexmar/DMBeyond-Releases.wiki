@@ -11,3 +11,5 @@ With this tool currently you can:
 - Export all Managerial Profile Settings as a single HTML file
 
 - More coming soon!
+
+Use the navigation to the right ---> for more details about each option

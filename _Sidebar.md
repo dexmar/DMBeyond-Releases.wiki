@@ -9,3 +9,5 @@
 [Change Manager Tendencies](Manager-Tendencies)
 
 [Set or Change Lineup](Set-or-Change-a-lineup)
+
+[Export Manager Profiles as HTML](Export-Managerial-Profiles-as-HTML)

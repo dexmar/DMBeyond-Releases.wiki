@@ -22,8 +22,10 @@ To set or change a lineup:
 
 - Before you write, check the folder: click Home on the left-hand column and look at the path box. It must be the season you exported from. If it's empty, the Write to DAT... button is greyed out; type the season folder into the box or click Browse... and pick it. Don't click Load here, that would close the JSON file you're editing. Then click Manager Profile on the left-hand column to go back.
 
-- To write the changes to the season, click the Write to DAT... button at the top of the program, next to the Team list. It doesn't ask you to pick a folder. Instead a message shows the folder it will write to. If that's the right season, click OK.
+- To write the changes to the season, click the Write to DAT... button at the top of the program, next to the Team list. It doesn't ask you to pick a folder. Instead a message shows the folder it will write to. If any lineup breaks a lineup rule, the message lists it too (see the next step). If that's the right season, click OK.
 
-- DMBeyond checks everything first (that the season matches your JSON file, and that your lineups are valid). If anything is wrong it shows an error and nothing is written. Before writing, it copies DMBMP.DAT to DMBMP.dat.bak in the same folder. Each Write to DAT replaces that backup, so keep your own backup too.
+- DMBeyond first checks that the season matches your JSON file. If a lineup breaks one of the usual lineup rules (no pitcher in a lineup without DH, a DH position in a lineup without DH, a pitcher in a DH lineup, the same position twice, or a batter with no position), the message lists it as a warning, one line per lineup, for example: `Team Bono, Lineup 1 "Vs. RHP" (vs RHP, no DH): does not use DH but has 0 pitcher positions; does not use DH but has a DH position assigned`. That's allowed (some leagues park spare lineups this way). Click OK to write everything as it is, or Cancel to write nothing. After writing, the success message says how many lineup warnings there were.
+
+- If something is truly wrong (the season doesn't match your JSON file, or the file holds a value DMB can't use, such as a position code above 10), DMBeyond shows an error and nothing is written. Before writing, it copies DMBMP.DAT to DMBMP.dat.bak in the same folder. Each Write to DAT replaces that backup, so keep your own backup too.
 
 - Open the Diamond Mind game and load the season you just modified. Open the team you just modified in Roster/Manager Profile. If all went according to plan, you should see the lineup changes.

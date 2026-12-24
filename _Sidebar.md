@@ -1,5 +1,9 @@
 # Table of Contents
 
+## League database
+
+[Seasons and Database](Seasons-and-Database)
+
 ## Play-by-Play data
 
 ## Managerial Profiles
@@ -13,3 +17,7 @@
 [Set or Change Pitching Assignments](Set-or-Change-a-Pitching-Assignment)
 
 [Export Manager Profiles as HTML](Export-Managerial-Profiles-as-HTML)
+
+## About
+
+[Third-party notices](Third-Party-Notices)

@@ -2,7 +2,7 @@ To edit Manager Tendencies:
 
 # BEFORE YOU START, PLEASE MAKE SURE YOU BACKUP YOUR SEASON - THIS FEATURE IS STILL EXPERIMENTAL !!!
 
-- Load a season (Browse... -> [select season folder] -> Load, or click the season under Recent seasons). The season folder is now in the Home screen's path box. Write to DAT writes to that folder at the end.
+- Load a season (Browse... -> [select season folder] -> Load, or click the folder under Recent folders). The season folder is now in the Home screen's path box. Write to DAT writes to that folder at the end.
 
 - Click Export ▼ -> JSON - Per-Team Files (then choose the folder to export the teams). Each team gets its own file, named like TeamName_Year_profile.json.
 

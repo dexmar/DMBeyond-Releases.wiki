@@ -2,7 +2,7 @@ To set or change a lineup:
 
 # BEFORE YOU START, PLEASE MAKE SURE YOU BACKUP YOUR SEASON - THIS FEATURE IS STILL EXPERIMENTAL !!!
 
-- Load a season (Browse... -> [select season folder] -> Load, or click the season under Recent seasons). The season folder is now in the Home screen's path box. Remember this: Write to DAT writes to that folder at the end.
+- Load a season (Browse... -> [select season folder] -> Load, or click the folder under Recent folders). The season folder is now in the Home screen's path box. Remember this: Write to DAT writes to that folder at the end.
 
 - Click Export ▼ -> JSON - Per-Team Files (then choose the folder to export the teams). Each team gets its own file, named like TeamName_Year_profile.json.
 
@@ -26,6 +26,6 @@ To set or change a lineup:
 
 - DMBeyond first checks that the season matches your JSON file. If a lineup breaks one of the usual lineup rules (no pitcher in a lineup without DH, a DH position in a lineup without DH, a pitcher in a DH lineup, the same position twice, or a batter with no position), the message lists it as a warning, one line per lineup, for example: `Team Bono, Lineup 1 "Vs. RHP" (vs RHP, no DH): does not use DH but has 0 pitcher positions; does not use DH but has a DH position assigned`. That's allowed (some leagues park spare lineups this way). Click OK to write everything as it is, or Cancel to write nothing. After writing, the success message says how many lineup warnings there were.
 
-- If something is truly wrong (the season doesn't match your JSON file, or the file holds a value DMB can't use, such as a position code above 10), DMBeyond shows an error and nothing is written. Before writing, it copies DMBMP.DAT to DMBMP.dat.bak in the same folder. Each Write to DAT replaces that backup, so keep your own backup too.
+- If something is truly wrong (the season doesn't match your JSON file, or the file holds a value DMB can't use, such as a position code above 10), DMBeyond shows an error and nothing is written. Before writing, it copies DMBMP.DAT to DMBMP.dat.bak in the same folder. Each Write to DAT replaces that backup, so keep your own backup too. If the season's DMBMP.DAT fails DMBeyond's file check when you load or write, DMBeyond refuses before it changes anything. In the rare case that the file fails the check after the changes were written, the error says so. Restore the file by copying DMBMP.dat.bak over DMBMP.dat in the season folder.
 
 - Open the Diamond Mind game and load the season you just modified. Open the team you just modified in Roster/Manager Profile. If all went according to plan, you should see the lineup changes.

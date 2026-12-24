@@ -2,7 +2,7 @@ To set or change a pitching assignment:
 
 # BEFORE YOU START, PLEASE MAKE SURE YOU BACKUP YOUR SEASON - THIS FEATURE IS STILL EXPERIMENTAL !!!
 
-- Load a season (Browse... -> [select season folder] -> Load, or click the season under Recent seasons). The season folder is now in the Home screen's path box. Remember this: Write to DAT writes to that folder at the end.
+- Load a season (Browse... -> [select season folder] -> Load, or click the folder under Recent folders). The season folder is now in the Home screen's path box. Remember this: Write to DAT writes to that folder at the end.
 
 - Click Export ▼ -> JSON - Per-Team Files (then choose the folder to export the teams). Each team gets its own file, named like TeamName_Year_profile.json.
 
@@ -22,6 +22,6 @@ To set or change a pitching assignment:
 
 - To write the changes to the season, click the Write to DAT... button at the top of the program, next to the Team list. It doesn't ask you to pick a folder. Instead a message shows the folder it will write to. If that's the right season, click OK.
 
-- DMBeyond checks everything first (that the season matches your JSON file, and that your pitching assignments are valid). If anything is wrong it shows an error and nothing is written. Before writing, it copies DMBMP.DAT to DMBMP.dat.bak in the same folder. Each Write to DAT replaces that backup, so keep your own backup too.
+- DMBeyond checks everything first (that the season matches your JSON file, and that your pitching assignments are valid). If anything is wrong it shows an error and nothing is written. Before writing, it copies DMBMP.DAT to DMBMP.dat.bak in the same folder. Each Write to DAT replaces that backup, so keep your own backup too. If the season's DMBMP.DAT fails DMBeyond's file check when you load or write, DMBeyond refuses before it changes anything. In the rare case that the file fails the check after the changes were written, the error says so. Restore the file by copying DMBMP.dat.bak over DMBMP.dat in the season folder.
 
 - Open the Diamond Mind game and load the season you just modified. Open the team you just modified in Roster/Manager Profile. If all went according to plan, you should see the pitching changes.
